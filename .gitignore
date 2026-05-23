@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.vscode/
+*.log
+.DS_Store
+steam*.csv
+
+# Ảnh crawl (~4GB, không đẩy lên GitHub)
+data/screenshots/
